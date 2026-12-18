@@ -1,5 +1,5 @@
 /* Offline first. Bump VERSION when the shell or data changes. */
-var VERSION = 'stepway-v1';
+var VERSION = 'stepway-v2';
 var ASSETS = [
   './',
   './index.html',
